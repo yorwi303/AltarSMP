@@ -1,0 +1,9 @@
+{
+  "parent": "altarsmp:weapons/bloodlust",
+  "textures": {
+    "blade": "minecraft:block/nether_wart_block",
+    "blood": "minecraft:block/crimson_stem",
+    "guard": "minecraft:block/obsidian",
+    "particle": "minecraft:block/nether_wart_block"
+  }
+}
